@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #4A90E2;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+main {
+    padding: 2rem;
+    text-align: center;
+    flex: 1;
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+button {
+    background-color: #4A90E2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #357ABD;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Bem-vindo ao Meu Site</h1>
+</header>
+
+<main>
+<div class="container">
+    <h2>Estrutura Básica</h2>
+    <p>Este é um exemplo de código HTML e CSS juntos.</p>
+    <button onclick="alert('Funciona!')">Clique Aqui</button>
+</div>
+</main>
+
+<footer>
+<p>&copy; 2026 Meu Exemplo</p>
+</footer>
+
+</body>
+</html>
